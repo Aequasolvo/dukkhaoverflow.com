@@ -218,3 +218,7 @@ h3 { font-size: 19px; font-weight: 700; }
   .beats .beat .play::before { left: 15px; top: 11px; }
   .beats .beat .genero { font-size: 16px; }
 }
+
+/* Dos capturas lado a lado a todo el ancho */
+.galeria.dupla { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 700px) { .galeria.dupla { grid-template-columns: 1fr; } }

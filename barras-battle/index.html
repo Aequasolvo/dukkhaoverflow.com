@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Barras Battle: Freestyle Simulator · En desarrollo</title>
-<meta name="description" content="Batalla de gallos contra la máquina: tú rapeas, el rival te responde y el jurado decide. 116 rivales de 20 países, 12 escenarios y 50 beats propios. Un simulador de freestyle hecho para la escena hispanohablante, en desarrollo para PC.">
+<meta name="description" content="Batalla de gallos contra la máquina: tú rapeas, el rival te responde y el jurado decide. 116 rivales de 20 países, 12 escenarios, 55 beats propios y un modo película con historia rapeada. Un simulador de freestyle hecho para la escena hispanohablante, en desarrollo para PC.">
 <meta property="og:title" content="Barras Battle: Freestyle Simulator">
 <meta property="og:description" content="Tú rapeas, el rival te responde, el público decide. Simulador de batallas de freestyle en español, en desarrollo para PC.">
 <meta property="og:image" content="https://dukkhaoverflow.com/barras-battle/img/compartir-arena.jpg">
@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Sedgwick+Ave+Display&family=Rubik:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="estilo.css?v=20261124">
-<script src="pagina.js?v=20261124" defer></script>
+<link rel="stylesheet" href="estilo.css?v=20261205">
+<script src="pagina.js?v=20261205" defer></script>
 </head>
 <body>
 
@@ -27,10 +27,12 @@
     <a class="marca" href="#inicio"><span>Barras</span> Battle</a>
     <nav class="menu" aria-label="Secciones">
       <a href="#como">Cómo se juega</a>
+      <a href="#pelicula">Película</a>
       <a href="#escenarios">Escenarios</a>
-        <a href="#streaming">Ver streaming</a>
+      <a href="#streaming">Ver streaming</a>
       <a href="#rivales">Rivales</a>
       <a href="#tu-mc">Tu MC</a>
+      <a href="#libro">Libro de rimas</a>
       <a href="#beats">Beats</a>
       <a href="#avance">Estado</a>
     </nav>
@@ -59,8 +61,8 @@
     <div><b>12</b><span>escenarios</span></div>
     <div><b>116</b><span>rivales</span></div>
     <div><b>20</b><span>países</span></div>
-    <div><b>236</b><span>prendas</span></div>
-    <div><b>50</b><span>beats propios</span></div>
+    <div><b>+230</b><span>prendas</span></div>
+    <div><b>55</b><span>beats propios</span></div>
   </div>
 </section>
 
@@ -72,7 +74,7 @@
           <p>Nada de cartas ni opciones para elegir. Abres el micrófono, rimas sobre el beat y el rival te contesta a lo que dijiste. Si prefieres, también puedes escribir tus barras.</p>
         </div>
         <ol class="pasos">
-          <li><b>1</b><h3>Arma la batalla</h3><p>Elige rival, escenario, beat y formato. Cada rival tiene su estilo y su punto débil.</p></li>
+          <li><b>1</b><h3>Arma la batalla</h3><p>Elige rival, escenario, beat y formato, o deja que el azar decida. Cada rival tiene su estilo y su punto débil.</p></li>
           <li><b>2</b><h3>El rival abre</h3><p>Entra con su flow, sus muletillas y su voz, a tiempo con el beat.</p></li>
           <li><b>3</b><h3>Ida y vuelta</h3><p>Seis entradas de cuatro barras por lado, alternadas. Cuentan la rima, el tiempo, la respuesta y el ingenio.</p></li>
           <li><b>4</b><h3>Jurado y público</h3><p>El público reacciona en vivo y tres jueces votan. Si el jurado no se define, hay réplica: cuatro entradas más por lado.</p></li>
@@ -92,12 +94,27 @@
           <button class="foto" data-grande="img/momento_host.webp"><img src="img/momento_host-800.webp" alt="El host presenta la batalla en el teatro" loading="lazy"><span>El host abre la batalla</span></button>
           <button class="foto" data-grande="img/momento_rival.webp"><img src="img/momento_rival-800.webp" alt="Un rival rapeando en el club con el DJ y el público detrás" loading="lazy"><span>El rival tira su entrada</span></button>
           <button class="foto" data-grande="img/momento_jueces.webp"><img src="img/momento_jueces-800.webp" alt="Tres jueces votan y los carteles con los nombres de los MC quedan en el aire" loading="lazy"><span>Tres jueces, un veredicto</span></button>
-          <button class="foto" data-grande="img/momento_preparacion.webp"><img src="img/momento_preparacion-800.webp" alt="Pantalla de preparación con beat, escenario, rival, formato y modo" loading="lazy"><span>Arma tu batalla</span></button>
+          <button class="foto" data-grande="img/momento_preparacion.webp"><img src="img/momento_preparacion-800.webp" alt="Pantalla de preparación en la micro, con tu MC, los modos del juego y las perillas de beat, escenario, rival, formato y modo" loading="lazy"><span>Arma tu batalla</span></button>
         </div>
       </div>
     </section>
 
-    <section class="seccion" id="escenarios">
+    <section class="seccion" id="pelicula">
+      <div class="envoltura">
+        <div class="cabeza">
+          <span class="etiqueta">Película</span>
+          <h2>Una historia rapeada, y tú eliges el camino</h2>
+          <p>Tu MC parte desde abajo, en el paradero, con un parlante chico y un cuaderno. Entre batalla y batalla, la historia se cuenta en escenas con los mismos personajes del juego.</p>
+          <p>En cada entrada aparecen tres respuestas, una por camino: <b>Calle</b> 🤝, <b>Escándalo</b> 🔥 o <b>Producto</b> 💰. Con un clic eliges qué dice tu MC, y la historia sigue por ahí. Si no eliges, tu MC sigue el camino que traía. Las barras ya están escritas: aquí no hace falta rapear, solo decidir.</p>
+        </div>
+        <div class="galeria dupla">
+          <button class="foto" data-grande="img/pelicula_vineta.webp"><img src="img/pelicula_vineta-800.webp" alt="Escena de la película: la rival rapea en el pasillo de la micro mientras tu MC sube" loading="lazy"></button>
+          <button class="foto" data-grande="img/pelicula_tarjetas.webp"><img src="img/pelicula_tarjetas-800.webp" alt="Batalla en la micro con tres tarjetas abajo para elegir la respuesta de tu MC" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion oscura" id="escenarios">
       <div class="envoltura">
         <div class="cabeza">
           <span class="etiqueta">Escenarios</span>
@@ -132,29 +149,27 @@
       </div>
     </section>
 
-    <section class="seccion oscura" id="streaming">
+    <section class="seccion" id="streaming">
       <div class="envoltura dos">
         <div class="cabeza">
           <span class="etiqueta">Ver streaming</span>
           <h2>Siéntate a mirar</h2>
-          <p>Elige dos rivales, el escenario, el beat y el tono, y mira cómo se miden entre ellos. Espinas, un streamer de la escena, comenta la batalla en vivo desde su ventanita, con un chat que no para.</p>
-          <p>En el chat cada país apoya a su compatriota, y al final Espinas se despide con el resultado.</p>
+          <p>Elige dos rivales, el escenario y el beat, o deja todo al azar, y mira cómo se miden entre ellos. Las batallas se encadenan solas, una tras otra: entre batalla y batalla ves quién viene y la tabla del día.</p>
+          <p>Don Barrón, el streamer del staff de Barras Battle, las comenta en vivo desde su ventanita, lata en mano, con un chat que no para y donde cada país apoya a su compatriota.</p>
         </div>
-        <div class="galeria pares">
-          <button class="foto" data-grande="img/modo_streaming.webp"><img src="img/modo_streaming-800.webp" alt="Batalla entre dos rivales en el club, con el marcador, el chat en vivo y la ventanita del streamer" loading="lazy"></button>
-          <button class="foto" data-grande="img/modo_streaming_2.webp"><img src="img/modo_streaming_2-800.webp" alt="Final de la batalla con los jueces mostrando sus carteles y el streamer despidiéndose" loading="lazy"></button>
-        </div>
+        <figure class="captura"><button class="foto" data-grande="img/modo_streaming.webp"><img src="img/modo_streaming-800.webp" alt="Pausa entre batallas en la micro: el cartel de la próxima batalla, el chat en vivo y Don Barrón en su ventanita" loading="lazy"></button></figure>
       </div>
     </section>
 
-    <section class="seccion" id="rivales">
+    <section class="seccion oscura" id="rivales">
       <div class="envoltura dos">
         <div class="cabeza">
           <span class="etiqueta">Rivales</span>
           <h2>116 rivales, cada uno con su calle</h2>
           <p>Carniceros de sangre, ingenieros del punchline, estructuradores, musicales, chistosos y puristas del under. Cada rival tiene su personalidad, sus muletillas, su prenda propia y una voz con su acento: chileno, español, mexicano, rioplatense o caribeño.</p>
           <p>Van de la categoría E a la S. Cada categoría se abre al vencer a la mitad de los rivales de la anterior, así que a la S no se llega repitiendo al mismo.</p>
-          <p>En cada escenario hay un host distinto, cinco DJ se reparten las tornamesas y un jurado de tres que, en las tarimas más grandes, cede la mesa a tres invitados.</p>
+          <p>En el panel de rivales ves la ficha de cada uno, su estilo, en qué es fuerte y cuántas veces le has ganado o perdido.</p>
+          <p>Y en <b>La liga</b> conoces al resto: el host de cada escenario, los jueces, los DJ que se reparten las tornamesas y el streamer. Sus prendas también se ganan.</p>
         </div>
         <div class="paises">
           <h3>Rivales de 20 países</h3>
@@ -168,17 +183,37 @@
           <p class="nota"><b>Tu MC puede ser de cualquiera de los 20 países</b>, y el juego se adapta: el nombre de los escenarios, la bandera, la voz y la forma de hablar.</p>
         </div>
       </div>
+      <div class="envoltura">
+        <div class="galeria dupla">
+          <button class="foto" data-grande="img/panel_rivales.webp"><img src="img/panel_rivales-800.webp" alt="Panel de rivales de la categoría B con la ficha de un rival, sus ganadas y perdidas y sus estadísticas" loading="lazy"><span>El panel de rivales</span></button>
+          <button class="foto" data-grande="img/la_liga.webp"><img src="img/la_liga-800.webp" alt="La liga: pestañas de hosts, jueces, DJs y streamer, con la ficha del host de la arena" loading="lazy"><span>La liga</span></button>
+        </div>
+      </div>
     </section>
 
-    <section class="seccion oscura" id="tu-mc">
+    <section class="seccion" id="tu-mc">
       <div class="envoltura dos invertida">
         <figure class="captura"><img src="img/vestidor_mc.webp" alt="El vestidor de Tu MC con un MC de gorra plana, lentes de sol, cadena y chaqueta estampada" loading="lazy" width="1600" height="900"></figure>
         <div class="cabeza">
           <span class="etiqueta">Tu MC</span>
           <h2>Crea tu MC y vístelo a tu pinta</h2>
-          <p>236 prendas entre gorras, polerones, chaquetas, cadenas, lentes y zapatillas, con colores para teñir. Elige cuerpo, pelo, barba, piel y país.</p>
+          <p>Más de 230 prendas entre gorras, polerones, chaquetas, cadenas, lentes y zapatillas, con colores para teñir. Elige cuerpo, pelo, barba, piel y país.</p>
           <p>Partes con lo básico y el resto se gana. Cada rival que vences te entrega su prenda propia, y los jueces, hosts y DJ también tienen las suyas.</p>
         </div>
+      </div>
+    </section>
+
+    <section class="seccion oscura" id="libro">
+      <div class="envoltura dos">
+        <div class="cabeza">
+          <span class="etiqueta">Libro de rimas</span>
+          <h2>Todo lo que vas aprendiendo, en un libro</h2>
+          <p><b>Términos:</b> qué es una barra, una entrada, una rima interna o un remate, con ejemplos.</p>
+          <p><b>Jerga:</b> las palabras de la calle de los 20 países se anotan solas cuando las escuchas o las usas en una batalla.</p>
+          <p><b>Cómo te puntúan:</b> qué mira cada juez y cuánto pesa cada cosa.</p>
+          <p><b>Listado de prepas:</b> tus mejores entradas se guardan solas, y puedes guardar otras a mano, aunque hayas perdido.</p>
+        </div>
+        <figure class="captura"><img src="img/libro_rimas.webp" alt="Libro de rimas abierto en la pestaña Términos, con barra, entrada, rima consonante, rima asonante y más" loading="lazy" width="1600" height="900"></figure>
       </div>
     </section>
 
@@ -187,7 +222,7 @@
         <div class="cabeza">
           <span class="etiqueta">Beats</span>
           <h2>Beats hechos para el juego</h2>
-          <p>50 instrumentales propios en 15 estilos, con el tiempo exacto para que cada barra caiga en el pulso. Escucha algunos:</p>
+          <p>55 instrumentales propios en 16 estilos, beatbox incluido, con el tiempo exacto para que cada barra caiga en el pulso. Escucha algunos:</p>
         </div>
         <div class="beats">
           <button class="beat destacado" data-audio="audio/reggaeton_96.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Reggaetón <em>★ El favorito del creador</em></span><span class="bpm">96 BPM · La menor</span></button>
@@ -202,10 +237,11 @@
           <button class="beat" data-audio="audio/soul_82.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Soul</span><span class="bpm">82 BPM</span></button>
           <button class="beat" data-audio="audio/dancehall_100.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Dancehall</span><span class="bpm">100 BPM</span></button>
           <button class="beat" data-audio="audio/dnb_87.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Drum &amp; bass</span><span class="bpm">87 BPM</span></button>
+          <button class="beat" data-audio="audio/beatbox_90.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Beatbox</span><span class="bpm">90 BPM</span></button>
         </div>
         <ul class="estilos" aria-label="Estilos de beat">
           <li>Boom bap</li><li>Trap</li><li>Drill</li><li>Doble tempo</li><li>Reggaetón</li><li>Dembow</li><li>Cumbia</li><li>Dancehall</li>
-          <li>Reggae</li><li>Afrobeats</li><li>Soul</li><li>G-funk</li><li>Grime</li><li>Drum &amp; bass</li><li>Rap rock</li>
+          <li>Reggae</li><li>Afrobeats</li><li>Soul</li><li>G-funk</li><li>Grime</li><li>Drum &amp; bass</li><li>Rap rock</li><li>Beatbox</li>
         </ul>
       </div>
     </section>
@@ -246,7 +282,7 @@
         <div class="cabeza">
           <span class="etiqueta">Estado</span>
           <h2>En qué va el desarrollo</h2>
-          <p>Al 24 de noviembre de 2026.</p>
+          <p>Al 5 de diciembre de 2026.</p>
         </div>
         <div class="avance">
           <div class="col hecho">
@@ -254,11 +290,13 @@
             <ul>
               <li>12 escenarios con público, host y DJ</li>
               <li>116 rivales en seis categorías</li>
-              <li>Carrera del autobús al estadio, con reputación</li>
-              <li>Vestidor de Tu MC con 236 prendas</li>
-              <li>50 beats propios</li>
+              <li>Del autobús al estadio, con reputación</li>
+              <li>Vestidor de Tu MC con más de 230 prendas</li>
+              <li>55 beats propios, beatbox incluido</li>
               <li>Jurado de tres jueces y réplica</li>
-              <li>Modo Ver streaming</li>
+              <li>Modo película: primer capítulo</li>
+              <li>Ver streaming con Don Barrón</li>
+              <li>Libro de rimas y La liga</li>
               <li>Voces de rivales en cinco acentos</li>
             </ul>
           </div>
@@ -273,6 +311,10 @@
           <div class="col proximo">
             <h3>Antes del lanzamiento</h3>
             <ul>
+              <li>Los capítulos que siguen de la película</li>
+              <li>Carrera</li>
+              <li>Escuela de rimas</li>
+              <li>Sala de ensayo</li>
               <li>Página en Steam</li>
               <li>Fecha de lanzamiento</li>
             </ul>

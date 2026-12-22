@@ -15,7 +15,7 @@ import json, os, re, html
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGINAS = os.path.join(RAIZ, "_fuente", "paginas")
 SITIO = "https://dukkhaoverflow.com"
-VERSION_RECURSOS = "20261027b"
+VERSION_RECURSOS = "20261222"
 
 MENU = [
     ("inicio", "/", "Inicio"),
@@ -27,6 +27,7 @@ MENU = [
     ("soporte", "/soporte/", "Soporte"),
     ("prensa", "/prensa/", "Prensa"),
     ("barras", "/barras-battle/", "Barras Battle"),
+    ("duel", "/duel-of-crowns/", "Duel of Crowns"),
 ]
 
 
@@ -55,6 +56,7 @@ PIE = """<footer class="envoltura pie">
     <a href="/estado/">Estado de los servidores</a>
     <a href="/legal/">Privacidad y términos</a>
     <a href="/barras-battle/">Barras Battle: nuestro próximo juego</a>
+    <a href="/duel-of-crowns/">Duel of Crowns: en desarrollo</a>
   </div>
   <p>© 2026 Dukkha Overflow. Steam y su logo son marcas de Valve Corporation.</p>
 </footer>"""
@@ -125,6 +127,7 @@ def main():
         print("ok", destino[len(RAIZ) + 1:])
     rutas.append("/legal/")
     rutas.append("/barras-battle/")  # página propia del otro juego (carpeta barras-battle/, sin armar)
+    rutas.append("/duel-of-crowns/")  # igual: carpeta duel-of-crowns/, sin armar
     with open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for r in rutas:

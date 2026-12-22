@@ -108,6 +108,7 @@ a:focus-visible, .boton:focus-visible { outline: 2px solid var(--cian); outline-
 .estado-pildora.en-linea i { background: #4ade80; box-shadow: 0 0 8px #4ade80; }
 .estado-pildora.caido i { background: #f87171; }
 @media (max-width: 560px) { .estado-pildora span { display: none; } .barra .envoltura { gap: 10px; } }
+@media (min-width: 1260px) { .barra .envoltura { max-width: 1230px; } .menu { -webkit-mask-image: none; mask-image: none; } }
 
 .pagina { padding-block: 40px 64px; display: grid; gap: 28px; }
 .pagina > .cabeza h1 { font-size: clamp(28px, 5vw, 44px); }

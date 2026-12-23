@@ -1,4 +1,4 @@
-/* Duel of Crowns: página de avance. Todo lo de esta carpeta usa rutas relativas, así se puede mover a otro dominio.
+/* Kings to Arms: página de avance. Todo lo de esta carpeta usa rutas relativas, así se puede mover a otro dominio.
    Colores y letras son los del juego (scripts/ui_estilo.gd): madera, oro, y el azul y rojo de los dos bandos. */
 :root {
   --fondo: #1d130c;

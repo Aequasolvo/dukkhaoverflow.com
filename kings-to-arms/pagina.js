@@ -1,6 +1,6 @@
-// Duel of Crowns: página de avance. Música, visor de capturas y lista de correo.
+// Kings to Arms: página de avance. Música, visor de capturas y lista de correo.
 // La lista de correo usa la misma API que dukkhaoverflow.com (/publico/formulario, tipo "correo"),
-// marcada con datos.canal = "duel-of-crowns" para separarla de la de Dukkha en el panel.
+// marcada con datos.canal = "duel-of-crowns" (el nombre anterior del juego) para no partir en dos la lista del panel.
 const API = 'https://api.dukkhaoverflow.com';
 
 // --- Música: un tema sonando a la vez ---

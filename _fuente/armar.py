@@ -27,7 +27,7 @@ MENU = [
     ("soporte", "/soporte/", "Soporte"),
     ("prensa", "/prensa/", "Prensa"),
     ("barras", "/barras-battle/", "Barras Battle"),
-    ("duel", "/duel-of-crowns/", "Duel of Crowns"),
+    ("kings", "/kings-to-arms/", "Kings to Arms"),
 ]
 
 
@@ -56,7 +56,7 @@ PIE = """<footer class="envoltura pie">
     <a href="/estado/">Estado de los servidores</a>
     <a href="/legal/">Privacidad y términos</a>
     <a href="/barras-battle/">Barras Battle: nuestro próximo juego</a>
-    <a href="/duel-of-crowns/">Duel of Crowns: en desarrollo</a>
+    <a href="/kings-to-arms/">Kings to Arms: en desarrollo</a>
   </div>
   <p>© 2026 Dukkha Overflow. Steam y su logo son marcas de Valve Corporation.</p>
 </footer>"""
@@ -127,7 +127,7 @@ def main():
         print("ok", destino[len(RAIZ) + 1:])
     rutas.append("/legal/")
     rutas.append("/barras-battle/")  # página propia del otro juego (carpeta barras-battle/, sin armar)
-    rutas.append("/duel-of-crowns/")  # igual: carpeta duel-of-crowns/, sin armar
+    rutas.append("/kings-to-arms/")  # igual: carpeta kings-to-arms/, sin armar (duel-of-crowns/ solo redirige aquí)
     with open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         for r in rutas:

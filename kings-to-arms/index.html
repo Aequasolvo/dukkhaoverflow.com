@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kings to Arms · En desarrollo</title>
+<meta name="description" content="Cuatro reyes, diez por bando y todos contra todos. Batallas de fantasía en tiempo real con 25 héroes, monstruos y un demonio que cuida el altar. En desarrollo para PC.">
+<meta property="og:title" content="Kings to Arms">
+<meta property="og:description" content="Cuatro reyes, diez por bando y todos contra todos. Batallas de fantasía en tiempo real. En desarrollo para PC.">
+<meta property="og:image" content="https://dukkhaoverflow.com/kings-to-arms/img/compartir.jpg">
+<meta property="og:url" content="https://dukkhaoverflow.com/kings-to-arms/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_LA">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dukkhaoverflow.com/kings-to-arms/">
+<link rel="icon" href="img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&family=Cinzel+Decorative:wght@700;900&display=swap">
+<link rel="stylesheet" href="estilo.css?v=20261223c">
+<script src="pagina.js?v=20261223c" defer></script>
+<script src="mapas/mapas.js?v=20261223c" defer></script>
+<script src="mapas/generador.js?v=20261223c" defer></script>
+</head>
+<body>
+
+<header class="barra">
+  <div class="envoltura">
+    <a class="marca" href="#inicio">Kings to Arms</a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#como">Cómo se juega</a>
+      <a href="#ganar">Cómo se gana</a>
+      <a href="#reinos">Reyes y mapas</a>
+      <a href="#heroes">Héroes</a>
+      <a href="#sinergias">Sinergias</a>
+      <a href="#musica">Música</a>
+      <a href="#avance">Estado</a>
+    </nav>
+    <a class="boton chico" href="#aviso">Avísame</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="portada">
+  <img class="portada-fondo" src="img/portada.webp" alt="" fetchpriority="high">
+  <div class="envoltura portada-texto">
+    <span class="pildora"><i></i> En desarrollo · PC</span>
+    <h1 class="logo">Kings<br>to Arms</h1>
+    <p class="lema">Tu rey y nueve héroes contra otros tres reyes y los suyos. <b>Si cae tu corona, quedas fuera.</b></p>
+    <div class="botones">
+      <a class="boton" href="#aviso">Avísame cuando salga</a>
+      <a class="boton fantasma" href="#musica">▶ Escucha la música</a>
+    </div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="El juego en cifras">
+  <div class="envoltura">
+    <div><b>4 reyes</b><span>todos contra todos</span></div>
+    <div><b>10</b><span>por bando</span></div>
+    <div><b>25</b><span>héroes</span></div>
+    <div><b>5</b><span>reyes rivales</span></div>
+    <div><b>36</b><span>sinergias</span></div>
+  </div>
+</section>
+
+<section class="seccion" id="como">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Tú mandas, ellos pelean</h2>
+      <p>Una batalla de estrategia en tiempo real para un jugador, contra tres reyes que maneja la IA. Mueves a tus héroes con el mouse, usas sus habilidades con Q y E, y puedes pausar para dar órdenes con calma.</p>
+    </div>
+    <ol class="pasos">
+      <li><b>1</b><h3>Elige a tus nueve</h3><p>El rey va siempre. Los otros nueve los escoges tú entre 25 héroes, cada uno con dos habilidades activas y una pasiva.</p></li>
+      <li><b>2</b><h3>Arma los grupos</h3><p>Hasta cinco grupos, cada uno con su líder y su formación. Decide también qué habilidades se compran primero.</p></li>
+      <li><b>3</b><h3>Explora y hazte fuerte</h3><p>El mapa parte cubierto de niebla. Caza monstruos, abre cofres y toma torres para juntar oro y experiencia.</p></li>
+      <li><b>4</b><h3>Ve por la corona</h3><p>Tienes quince minutos. Si nadie gana antes, vence el reino con más puntos de altar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="seccion oscura" id="batalla">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Así se ve una batalla</h2>
+    </div>
+    <div class="galeria momentos">
+      <button class="foto grande" data-grande="img/batalla_1.webp"><img src="img/batalla_1.webp" alt="Cuatro reyes se pelean un dragón carmesí junto a una laguna del Valle de las Coronas" loading="lazy"></button>
+      <button class="foto" data-grande="img/batalla_2.webp"><img src="img/batalla_2-800.webp" alt="Los héroes de cuatro reinos rodean a un dragón carmesí entre las torres" loading="lazy"></button>
+      <button class="foto" data-grande="img/batalla_hud.webp"><img src="img/batalla_hud-800.webp" alt="Pelea alrededor del Demonio, con el marcador de los cuatro reyes, el minimapa y las tarjetas de los diez del equipo" loading="lazy"><span>Tus grupos, a la vista</span></button>
+      <button class="foto" data-grande="img/planificacion.webp"><img src="img/planificacion-800.webp" alt="Pantalla de planificación con las tres habilidades del Rey y el orden en que se compran" loading="lazy"><span>Planifica cada héroe</span></button>
+    </div>
+    <p class="nota">Capturas del juego en desarrollo. Todo puede cambiar antes del lanzamiento.</p>
+  </div>
+</section>
+
+<section class="seccion" id="ganar">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Tres caminos a la victoria</h2>
+      <p>Los otros tres reyes también eligen el suyo, y entre ellos tampoco se llevan bien.</p>
+    </div>
+    <div class="caminos tres">
+      <article><h3>Sé el último en pie</h3><p>Un reino queda fuera si cae su rey, su maravilla o su último héroe. Quien lo elimina se lleva oro y experiencia.</p></article>
+      <article><h3>Domina el altar</h3><p>Está al centro del mapa y lo cuida un demonio. Derrótalo y sostén el altar 45 segundos.</p></article>
+      <article><h3>Reúne tres reliquias</h3><p>Hay cinco: una la guarda el demonio y las otras, cuatro dragones carmesí. Si cae quien la lleva, la reliquia cae con él.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="reinos">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Cinco reyes, cinco reinos</h2>
+      <p>En cada batalla te tocan tres: el dueño del mapa y otros dos al azar. Todos tienen su forma de pelear y la boca grande. Se enfrentan en Normal, Difícil y Pesadilla.</p>
+    </div>
+    <div class="reinos">
+<!--reinos-->
+        <article class="reino rufian">
+          <button class="foto" data-grande="img/mapa_valle.webp"><img src="img/mapa_valle-800.webp" alt="Los cuatro reinos rodean el altar del Demonio en el Valle de las Coronas" loading="lazy"><span>Valle de las Coronas</span></button>
+          <div class="reino-texto">
+            <div class="rey"><img src="img/reyes/rufian.webp" alt="Retrato: Rey Rufián" width="96" height="96" loading="lazy"><div><h3>Rey Rufián</h3><p>Fanfarrón. Ataca temprano las maravillas.</p></div></div>
+            <blockquote>Afila tus espadas. Yo ya afilé mi bigote.</blockquote>
+            <ul><li>El agua cambia en cada partida: ríos, fosos, lagunas o un gran lago.</li><li>En el minuto 5 llega una carreta de oro: escóltala hasta tu castillo.</li><li>En el minuto 8 baja un dragón carmesí más.</li></ul>
+          </div>
+        </article>
+        <article class="reino codicia">
+          <button class="foto" data-grande="img/mapa_minas.webp"><img src="img/mapa_minas-800.webp" alt="Cuatro reinos pelean por el altar de las Minas del Barón, dentro del círculo de rieles" loading="lazy"><span>Minas del Barón</span></button>
+          <div class="reino-texto">
+            <div class="rey"><img src="img/reyes/codicia.webp" alt="Retrato: Barón Codicia" width="96" height="96" loading="lazy"><div><h3>Barón Codicia</h3><p>Codicioso. Caza campamentos y cofres, y compra mucho.</p></div></div>
+            <blockquote>¡El Barón Codicia abre el negocio! Hoy cobro entrada.</blockquote>
+            <ul><li>Ocho minas dan oro a quien las tome.</li><li>Cada 3 minutos salen dos vagonetas cargadas que dan una vuelta al altar.</li><li>El primero que toca una se queda con su oro.</li></ul>
+          </div>
+        </article>
+        <article class="reino escarcha">
+          <button class="foto" data-grande="img/mapa_hielo.webp"><img src="img/mapa_hielo-800.webp" alt="Cuatro reinos pelean por el altar sobre el Lago Helado" loading="lazy"><span>Lago Helado</span></button>
+          <div class="reino-texto">
+            <div class="rey"><img src="img/reyes/escarcha.webp" alt="Retrato: Reina Escarcha" width="96" height="96" loading="lazy"><div><h3>Reina Escarcha</h3><p>Gélida. Avanza en bloque tras el muro de escudos y congela grupos.</p></div></div>
+            <blockquote>La Reina Escarcha te recibe. No te quites el abrigo.</blockquote>
+            <ul><li>Sobre el hielo se corre más rápido.</li><li>El fuego y las bombas abren hoyos, y el agua helada frena.</li><li>Una tormenta de nieve gira alrededor del altar. Dentro de ella ves la mitad.</li></ul>
+          </div>
+        </article>
+        <article class="reino sombrio">
+          <button class="foto" data-grande="img/mapa_pantano.webp"><img src="img/mapa_pantano-800.webp" alt="Pelea nocturna por el altar del Pantano Sombrío" loading="lazy"><span>Pantano Sombrío</span></button>
+          <div class="reino-texto">
+            <div class="rey"><img src="img/reyes/sombrio.webp" alt="Retrato: Duque Sombrío" width="96" height="96" loading="lazy"><div><h3>Duque Sombrío</h3><p>Oscuro. Va por el demonio y el altar antes que nadie.</p></div></div>
+            <blockquote>Bienvenido a tu última tarde soleada.</blockquote>
+            <ul><li>Es de noche y todos ven menos.</li><li>Los faroles que enciendes alumbran para tu bando.</li><li>Los esqueletos del cementerio se vuelven a levantar si nadie los vigila.</li></ul>
+          </div>
+        </article>
+        <article class="reino tirano">
+          <button class="foto" data-grande="img/mapa_volcan.webp"><img src="img/mapa_volcan-800.webp" alt="Cuatro reinos pelean por el altar del Volcán del Tirano, rodeado de lava" loading="lazy"><span>Volcán del Tirano</span></button>
+          <div class="reino-texto">
+            <div class="rey"><img src="img/reyes/tirano.webp" alt="Retrato: Gran Rey Tirano" width="96" height="96" loading="lazy"><div><h3>Gran Rey Tirano</h3><p>El último. Ataca por todos lados y tiene más oro.</p></div></div>
+            <blockquote>Venciste a los otros reyes. Qué tierno. Yo soy distinto.</blockquote>
+            <ul><li>La lava no se cruza: hay que buscar los puentes o rodearla.</li><li>Cada 4 minutos cuatro respiraderos hacen erupción y su zona arde.</li><li>Cada maravilla está tras una muralla con dos puertas: hay que abrirse paso a golpes.</li></ul>
+          </div>
+        </article>
+        <!--/reinos-->
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="mapas">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Genera un mapa</h2>
+      <p>El mapa se arma en cada partida. Elige un reino, la forma del terreno y dónde parte tu base, o deja que lo decida la suerte.</p>
+    </div>
+    <div class="gm-reinos" id="gm-reinos" role="group" aria-label="Reino"></div>
+    <div class="gm">
+      <div class="gm-lienzo"><canvas id="gm-mapa" role="img" aria-label="Mapa visto desde arriba"></canvas></div>
+      <div class="gm-panel">
+        <div class="gm-ficha">
+          <h3 id="gm-nombre">Valle de las Coronas</h3>
+          <p class="gm-datos"><span id="gm-numero"></span></p>
+          <p id="gm-texto" aria-live="polite">Cargando los mapas…</p>
+        </div>
+        <div class="gm-botones">
+          <button type="button" class="boton" id="gm-azar">Generar otro mapa</button>
+          <button type="button" class="boton fantasma" id="gm-variante">Otra variante</button>
+        </div>
+        <div><h4>Forma del terreno</h4><div class="gm-formas" id="gm-formas" role="group" aria-label="Forma del terreno"></div></div>
+        <div class="gm-base">
+          <div class="gm-casillas" id="gm-casillas" role="group" aria-label="Dónde parte tu base"></div>
+          <div><h4>Dónde parte tu base</h4><p>Tu cuarto del mapa tiene nueve casillas: la 1 es la esquina y la 9 está junto al Demonio. Los otros tres reyes reciben el mismo terreno, girado.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="nota">Los mapas salen del juego, que sigue en desarrollo: pueden cambiar.</p>
+  </div>
+</section>
+
+<section class="seccion pradera" id="heroes">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>25 héroes para nueve puestos</h2>
+      <p>Cada uno tiene tres habilidades, y cada habilidad, tres mejoras. Toca un héroe para ver qué hace.</p>
+    </div>
+    <div class="heroes">
+<!--heroes-->
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/guerrero.webp" alt="" width="160" height="160" loading="lazy"><b>Guerrero</b><span class="ficha" hidden><i>Va al frente y protege al que tiene al lado.</i><ul><li><b>Embestida</b> Arremete contra un enemigo.</li><li><b>Torbellino</b> Gira y daña a todos a su alrededor.</li><li><b>Guardia</b> El aliado de al lado recibe menos daño si está herido <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/arquero.webp" alt="" width="160" height="160" loading="lazy"><b>Arquera</b><span class="ficha" hidden><i>Tiro largo, siempre que tenga línea de tiro.</i><ul><li><b>Lluvia de flechas</b> Ocho flechas sobre una zona.</li><li><b>Tiro certero</b> Una flecha que ignora la cobertura.</li><li><b>Ojo de halcón</b> Más alcance si está quieta o en una torre <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/mago.webp" alt="" width="160" height="160" loading="lazy"><b>Mago</b><span class="ficha" hidden><i>Fuego en arco que enciende el aceite.</i><ul><li><b>Meteoro</b> Cae sobre una zona.</li><li><b>Muro de fuego</b> Una línea que quema a quien la cruza.</li><li><b>Piromanía</b> Sus bolas dejan fuego en el suelo por un rato <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/sanador.webp" alt="" width="160" height="160" loading="lazy"><b>Sanadora</b><span class="ficha" hidden><i>Cura, da escudos y revive a los caídos.</i><ul><li><b>Revivir</b> Levanta a un caído, con usos contados.</li><li><b>Bendición</b> Un escudo que absorbe daño.</li><li><b>Manos curativas</b> Cura sola a un aliado herido <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/picaro.webp" alt="" width="160" height="160" loading="lazy"><b>Pícaro</b><span class="ficha" hidden><i>Bombas, trampas y golpes por la espalda.</i><ul><li><b>Trampa</b> Explota cuando la pisan.</li><li><b>Bomba de humo</b> Dentro no se ve ni llegan las flechas.</li><li><b>Puñalada</b> Más daño por la espalda o el flanco <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/lancero.webp" alt="" width="160" height="160" loading="lazy"><b>Lancero</b><span class="ficha" hidden><i>Alcance largo y doble daño al rey.</i><ul><li><b>Estocada</b> Un golpe fuerte que empuja.</li><li><b>Erizo de lanzas</b> Se planta y frena a quien se acerca.</li><li><b>Cazarreyes</b> Doble daño al rey rival <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bardo.webp" alt="" width="160" height="160" loading="lazy"><b>Bardo</b><span class="ficha" hidden><i>Acelera a los suyos y quita el miedo.</i><ul><li><b>Himno</b> Cura y quita el miedo a los cercanos.</li><li><b>Canción de guerra</b> Todos atacan y caminan más rápido.</li><li><b>Ritmo</b> Con aliados cerca, atacan más rápido <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/cazadora.webp" alt="" width="160" height="160" loading="lazy"><b>Cazadora</b><span class="ficha" hidden><i>Flechas y un lobo que nunca la deja.</i><ul><li><b>Ojo de cazadora</b> Ve más lejos y dentro del pasto alto.</li><li><b>Marcar presa</b> El marcado se ve en la niebla y recibe más daño.</li><li><b>Lobo compañero</b> Su lobo salta sobre el objetivo y lo derriba <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/druida.webp" alt="" width="160" height="160" loading="lazy"><b>Druida</b><span class="ficha" hidden><i>Raíces que atrapan y pasto que oculta.</i><ul><li><b>Enredaderas</b> Inmovilizan a todos en una zona.</li><li><b>Bosque vivo</b> Hace crecer pasto alto para esconder a los tuyos.</li><li><b>Savia</b> Se cura cerca de los árboles <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/escudero.webp" alt="" width="160" height="160" loading="lazy"><b>Escudero</b><span class="ficha" hidden><i>El más resistente; planta un muro de escudos.</i><ul><li><b>Muro de escudos</b> Una barrera que frena los disparos.</li><li><b>Provocar</b> Los enemigos cercanos lo atacan solo a él.</li><li><b>Piel de hierro</b> Armadura cuando está herido o provocando <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/barbara.webp" alt="" width="160" height="160" loading="lazy"><b>Bárbara</b><span class="ficha" hidden><i>Pega más fuerte cuanta menos vida le queda.</i><ul><li><b>Golpe sísmico</b> Daña y frena a todos a su alrededor.</li><li><b>Furia</b> Más daño y velocidad, pero también recibe más.</li><li><b>Sed de sangre</b> Más daño con menos vida <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/explorador.webp" alt="" width="160" height="160" loading="lazy"><b>Explorador</b><span class="ficha" hidden><i>A caballo, el más rápido del campo.</i><ul><li><b>Galope</b> Cruza entre los enemigos sin frenar.</li><li><b>Bengala</b> Revela una zona grande, con niebla y todo.</li><li><b>Ojos del reino</b> Ve más lejos si no está peleando <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/corsario.webp" alt="" width="160" height="160" loading="lazy"><b>Corsario</b><span class="ficha" hidden><i>Sable, garfio y pistolón.</i><ul><li><b>Garfio</b> Engancha a un enemigo y lo arrastra.</li><li><b>Pistolón</b> Un disparo que empuja.</li><li><b>Botín</b> Oro por cada héroe rival que cae cerca <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/zapador.webp" alt="" width="160" height="160" loading="lazy"><b>Zapador</b><span class="ficha" hidden><i>Se infiltra bajo tierra y cubre a los suyos.</i><ul><li><b>Túnel</b> Avanza bajo tierra sin que nadie lo vea.</li><li><b>Carga explosiva</b> Triple daño a la maravilla y a los muros.</li><li><b>Sacos automáticos</b> Pone cobertura cuando disparan a un aliado <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/alquimista.webp" alt="" width="160" height="160" loading="lazy"><b>Alquimista</b><span class="ficha" hidden><i>Pociones que curan y frascos que envenenan.</i><ul><li><b>Poción curativa</b> Cura a todos en una zona.</li><li><b>Frasco venenoso</b> Deja veneno en el suelo.</li><li><b>Destilería</b> Las pociones del equipo rinden más <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bufon.webp" alt="" width="160" height="160" loading="lazy"><b>Bufón</b><span class="ficha" hidden><i>Distrae, esquiva y deja cajas sorpresa.</i><ul><li><b>Burla</b> Los enemigos lo persiguen mientras esquiva.</li><li><b>Caja sorpresa</b> El que la toca camina al revés.</li><li><b>Payasada</b> A veces esquiva el golpe con una voltereta <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/monje.webp" alt="" width="160" height="160" loading="lazy"><b>Monje</b><span class="ficha" hidden><i>Puños rápidos y una palma que cura.</i><ul><li><b>Ráfaga de puños</b> Cinco golpes en un segundo.</li><li><b>Palma sanadora</b> Se cura y cura a un aliado.</li><li><b>Meditación</b> Recupera vida cuando no pelea <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/hechicera.webp" alt="" width="160" height="160" loading="lazy"><b>Hechicera</b><span class="ficha" hidden><i>Hielo que frena y congela grupos.</i><ul><li><b>Ventisca</b> Congela a un grupo.</li><li><b>Lanza de hielo</b> Atraviesa y frena.</li><li><b>Frío</b> Sus disparos frenan a los heridos <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/tempestario.webp" alt="" width="160" height="160" loading="lazy"><b>Tempestario</b><span class="ficha" hidden><i>Rayos que saltan de enemigo en enemigo.</i><ul><li><b>Rayo en cadena</b> Salta a tres enemigos.</li><li><b>Tormenta</b> Una nube que descarga sobre una zona.</li><li><b>Carga estática</b> Cada cuarto ataque alcanza a otro enemigo <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/espia.webp" alt="" width="160" height="160" loading="lazy"><b>Espía</b><span class="ficha" hidden><i>Se disfraza con el color del rival.</i><ul><li><b>Disfraz</b> Las torres y la IA rival lo dejan pasar.</li><li><b>Sombra</b> Invisible por unos segundos.</li><li><b>Espía</b> Cada tanto revela a un enemigo <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/nigromante.webp" alt="" width="160" height="160" loading="lazy"><b>Nigromante</b><span class="ficha" hidden><i>Levanta monstruos caídos para su bando.</i><ul><li><b>Alzar muertos</b> Un monstruo caído pelea para ti.</li><li><b>Drenar vida</b> Daña y se cura lo mismo.</li><li><b>Aura de miedo</b> Con un monstruo alzado, asusta a los cercanos <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bruja.webp" alt="" width="160" height="160" loading="lazy"><b>Bruja</b><span class="ficha" hidden><i>Maldice y convierte en sapo.</i><ul><li><b>Maldición</b> El maldito recibe más daño.</li><li><b>Sapo</b> Convierte a un enemigo en sapo.</li><li><b>Mal de ojo</b> Sus golpes frenan a malditos y cercanos <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/artillero.webp" alt="" width="160" height="160" loading="lazy"><b>Artillero</b><span class="ficha" hidden><i>Una catapulta que rompe coberturas.</i><ul><li><b>Catapulta</b> Rompe muros, sacos y carretas.</li><li><b>Metralla</b> Poco daño y mucho miedo.</li><li><b>Ingeniero de asedio</b> Quieto, daña más a las estructuras <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/cambiaformas.webp" alt="" width="160" height="160" loading="lazy"><b>Cambiaformas</b><span class="ficha" hidden><i>Mujer de lejos, loba de cerca.</i><ul><li><b>Salto feroz</b> Se vuelve loba y derriba a un enemigo.</li><li><b>Desgarro</b> Se vuelve loba y daña en círculo.</li><li><b>Instinto</b> Como loba, remata a los heridos <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/grifonera.webp" alt="" width="160" height="160" loading="lazy"><b>Grifonera</b><span class="ficha" hidden><i>Vuela sobre ríos y muros.</i><ul><li><b>Picada</b> Cae sobre un enemigo y lo derriba.</li><li><b>Rescate</b> Se lleva volando a un aliado.</li><li><b>Jinete del cielo</b> Ve por encima del pasto alto <em>(pasiva)</em>.</li></ul></span></button>
+          <!--/heroes-->
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="sinergias">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Mejor acompañados</h2>
+      <p>Hay 36 sinergias entre héroes. Se activan si van en el mismo grupo y pelean cerca, con un máximo de dos por grupo. Estas son algunas:</p>
+    </div>
+    <div class="sinergias">
+      <article><div class="par"><img src="img/heroes/arquero.webp" alt="Arquera" width="160" height="160" loading="lazy"><img src="img/heroes/mago.webp" alt="Mago" width="160" height="160" loading="lazy"></div><h3>Flechas de fuego</h3><p>La lluvia de flechas de la Arquera deja el suelo en llamas.</p></article>
+      <article><div class="par"><img src="img/heroes/bruja.webp" alt="Bruja" width="160" height="160" loading="lazy"><img src="img/heroes/hechicera.webp" alt="Hechicera" width="160" height="160" loading="lazy"><img src="img/heroes/cambiaformas.webp" alt="Cambiaformas" width="160" height="160" loading="lazy"></div><h3>Aquelarre</h3><p>Con dos de las tres recargan más rápido. Con las tres, mucho más.</p></article>
+      <article><div class="par"><img src="img/heroes/tempestario.webp" alt="Tempestario" width="160" height="160" loading="lazy"><img src="img/heroes/hechicera.webp" alt="Hechicera" width="160" height="160" loading="lazy"></div><h3>Tormenta helada</h3><p>Los rayos hacen el doble de daño a los enemigos congelados.</p></article>
+      <article><div class="par"><img src="img/heroes/zapador.webp" alt="Zapador" width="160" height="160" loading="lazy"><img src="img/heroes/explorador.webp" alt="Explorador" width="160" height="160" loading="lazy"></div><h3>Avanzada</h3><p>El túnel del Zapador puede salir junto al Explorador, esté donde esté.</p></article>
+      <article><div class="par"><img src="img/heroes/guerrero.webp" alt="Guerrero" width="160" height="160" loading="lazy"><img src="img/heroes/lancero.webp" alt="Lancero" width="160" height="160" loading="lazy"><img src="img/heroes/escudero.webp" alt="Escudero" width="160" height="160" loading="lazy"></div><h3>Muralla</h3><p>Aguantan más los golpes, y quien golpea al Escudero se lleva una estocada.</p></article>
+      <article><div class="par"><img src="img/heroes/nigromante.webp" alt="Nigromante" width="160" height="160" loading="lazy"><img src="img/heroes/bruja.webp" alt="Bruja" width="160" height="160" loading="lazy"></div><h3>Pacto oscuro</h3><p>El enemigo maldito que muere se levanta para tu bando, aunque sea un héroe.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="monstruos">
+  <div class="envoltura dos">
+    <div class="cabeza">
+      <h2>No están solos en el mapa</h2>
+      <p>Goblins, orcos, trolls, esqueletos, elementales y dragones cuidan los campamentos, y cada reino tiene además los suyos: kobolds y un topo gigante en las minas, un yeti en el hielo, hombres lagarto en el pantano, un minotauro de obsidiana en el volcán.</p>
+      <p>Casi todos los héroes son fuertes contra unos y débiles contra otros, así que conviene pensar a quién mandas a cazar.</p>
+    </div>
+    <figure class="captura"><button class="foto" data-grande="img/monstruos.webp"><img src="img/monstruos-800.webp" alt="El Demonio cuida el altar mientras cuatro reinos se acercan por los puentes" loading="lazy"></button></figure>
+  </div>
+</section>
+
+<section class="seccion" id="tienda">
+  <div class="envoltura dos invertida">
+    <figure class="captura"><button class="foto" data-grande="img/tienda.webp"><img src="img/tienda-800.webp" alt="La Tienda real con títulos, marcos, estandartes y festejos" loading="lazy"></button></figure>
+    <div class="cabeza">
+      <h2>Las coronas se lucen</h2>
+      <p>Cada partida te da coronas. Con ellas subes de rango, de Escudero a Rey, y compras adornos en la Tienda real: títulos, marcos, estandartes para tu castillo y festejos de victoria.</p>
+      <p>Son solo adornos. Ninguno da ventaja en la batalla.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="musica">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Música hecha para el juego</h2>
+      <p>Trece temas de aire medieval, con laúd, arpa, fídula y percusión de mano. Cambian solos según exploras, peleas o se acaba el tiempo.</p>
+    </div>
+    <div class="beats">
+      <button class="beat" data-audio="audio/danza.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Danza</span><span class="bpm">Menú</span></button>
+      <button class="beat" data-audio="audio/estampida.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Estampida</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/saltarello.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Saltarello</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/branle.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Branle</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/mercado.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Mercado</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/carga.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Carga</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/altar.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Altar</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/asedio.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Asedio</span><span class="bpm">Batalla</span></button>
+      <button class="beat" data-audio="audio/vigilia.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Vigilia</span><span class="bpm">Exploración</span></button>
+      <button class="beat" data-audio="audio/monjes.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Monjes</span><span class="bpm">Exploración</span></button>
+      <button class="beat" data-audio="audio/niebla.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Niebla</span><span class="bpm">Exploración</span></button>
+      <button class="beat" data-audio="audio/ultima_luz.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Última luz</span><span class="bpm">Último minuto</span></button>
+      <button class="beat" data-audio="audio/monasterio.mp3"><i class="play" aria-hidden="true"></i><span class="genero">Monasterio</span><span class="bpm">Final</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="avance">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>En qué va el desarrollo</h2>
+      <p>Al 23 de diciembre de 2026.</p>
+    </div>
+    <div class="avance">
+      <div class="col hecho">
+        <h3>Listo</h3>
+        <ul>
+          <li>Batallas de cuatro reyes, todos contra todos</li>
+          <li>25 héroes, con tres habilidades y tres mejoras en cada una</li>
+          <li>Cinco reyes rivales en tres dificultades</li>
+          <li>Valle de las Coronas, con seis formas de terreno</li>
+          <li>36 sinergias</li>
+          <li>Planificación de grupos y formaciones</li>
+          <li>Tutorial en tres partes</li>
+          <li>Tienda real y rangos</li>
+          <li>Español e inglés, y modo daltónico</li>
+        </ul>
+      </div>
+      <div class="col curso">
+        <h3>Puliendo</h3>
+        <ul>
+          <li>Minas, Pantano, Lago Helado y Volcán para cuatro reyes</li>
+          <li>Equilibrio entre héroes y mapas</li>
+          <li>La inteligencia de los reyes rivales</li>
+          <li>Rendimiento en las peleas grandes</li>
+        </ul>
+      </div>
+      <div class="col proximo">
+        <h3>Antes del lanzamiento</h3>
+        <ul>
+          <li>Página en Steam</li>
+          <li>Fecha de lanzamiento</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion aviso" id="aviso">
+  <div class="envoltura dos">
+    <div class="cabeza">
+      <h2>Te avisamos cuando suene el cuerno</h2>
+      <p>Un correo cuando haya prueba abierta y otro el día del lanzamiento. Nada más, y te puedes dar de baja cuando quieras.</p>
+    </div>
+    <form class="formulario" id="form-aviso" novalidate>
+      <label for="correo">Tu correo</label>
+      <input id="correo" name="correo" type="email" autocomplete="email" required placeholder="tu@correo.com">
+      <label class="casilla"><input type="checkbox" name="acepto" required> <span>Acepto recibir correos sobre Kings to Arms. Mira la <a href="/legal/#listas">política de privacidad</a>.</span></label>
+      <div class="trampa" aria-hidden="true"><label>Sitio web <input name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
+      <div class="turnstile"></div>
+      <button class="boton" type="submit">Avísame</button>
+      <p class="respuesta" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="envoltura">
+    <p class="logo-pie">Kings to Arms</p>
+    <p>Un juego en desarrollo del creador de <a href="/">Dukkha Overflow</a> y <a href="/barras-battle/">Barras Battle</a>.</p>
+    <p class="menor">Los nombres, personajes y reinos son ficticios. Emblemas de los estandartes: <a href="https://game-icons.net">game-icons.net</a>, <a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>. <a href="/legal/">Privacidad y términos</a>.</p>
+  </div>
+</footer>
+
+<dialog class="visor" id="visor">
+  <img alt="">
+  <button class="cerrar" aria-label="Cerrar">✕</button>
+</dialog>
+
+<dialog class="ficha-heroe" id="ficha" aria-labelledby="ficha-nombre">
+  <button class="cerrar" aria-label="Cerrar">✕</button>
+  <img alt="" width="160" height="160">
+  <div><h3 id="ficha-nombre"></h3><div class="ficha-cuerpo"></div></div>
+</dialog>
+
+</body>
+</html>

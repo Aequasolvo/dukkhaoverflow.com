@@ -17,8 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&family=Cinzel+Decorative:wght@700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=20261222">
+<link rel="stylesheet" href="estilo.css?v=20261223">
 <script src="pagina.js?v=20261222" defer></script>
+<script src="mapas/mapas.js?v=20261223" defer></script>
+<script src="mapas/generador.js?v=20261223" defer></script>
 </head>
 <body>
 
@@ -158,6 +160,36 @@
         </article>
         <!--/reinos-->
     </div>
+  </div>
+</section>
+
+<section class="seccion" id="mapas">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Genera un mapa</h2>
+      <p>En las batallas de cuatro reyes, el mapa se arma en cada partida. Elige un reino, la forma del terreno y dónde parte tu base, o deja que lo decida la suerte.</p>
+    </div>
+    <div class="gm-reinos" id="gm-reinos" role="group" aria-label="Reino"></div>
+    <div class="gm">
+      <div class="gm-lienzo"><canvas id="gm-mapa" role="img" aria-label="Mapa visto desde arriba"></canvas></div>
+      <div class="gm-panel">
+        <div class="gm-ficha">
+          <h3 id="gm-nombre">Valle de las Coronas</h3>
+          <p class="gm-datos"><b id="gm-marca"></b> <span id="gm-numero"></span></p>
+          <p id="gm-texto" aria-live="polite">Cargando los mapas…</p>
+        </div>
+        <div class="gm-botones">
+          <button type="button" class="boton" id="gm-azar">Generar otro mapa</button>
+          <button type="button" class="boton fantasma" id="gm-variante">Otra variante</button>
+        </div>
+        <div><h4>Forma del terreno</h4><div class="gm-formas" id="gm-formas" role="group" aria-label="Forma del terreno"></div></div>
+        <div class="gm-base">
+          <div class="gm-casillas" id="gm-casillas" role="group" aria-label="Dónde parte tu base"></div>
+          <div><h4>Dónde parte tu base</h4><p>Tu cuarto del mapa tiene nueve casillas: la 1 es la esquina y la 9 está junto al Demonio. Los otros tres reyes reciben el mismo terreno, girado.</p></div>
+        </div>
+      </div>
+    </div>
+    <p class="nota">Los mapas del Valle de las Coronas salen del juego. Los de los otros reinos son bocetos y pueden cambiar.</p>
   </div>
 </section>
 

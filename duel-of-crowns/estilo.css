@@ -234,9 +234,6 @@ h3 { font-size: 23px; font-weight: 800; }
 .gm-panel h4 { margin: 0 0 8px; font-size: 19px; line-height: 1.2; }
 .gm-datos { color: var(--suave); font-size: 17px; }
 .gm-panel .gm-datos { margin-bottom: 8px; }
-.gm-datos b { display: inline-block; margin-right: 8px; padding: 1px 10px; border-radius: 6px; background: var(--pasto); color: #fff; }
-.gm-datos b.boceto { background: #80601f; }
-.gm-datos b:empty { display: none; }
 #gm-texto { min-height: 4.2em; }
 .gm-botones { display: flex; flex-wrap: wrap; gap: 10px; }
 .gm-botones .boton { flex: 1 1 auto; padding-inline: 16px; }
@@ -255,3 +252,5 @@ h3 { font-size: 23px; font-weight: 800; }
 .gm .gm-casillas button:disabled { background: none; border: 1px dashed var(--borde); color: #8d7556; cursor: default; }
 @media (max-width: 900px) { .gm { grid-template-columns: minmax(0, 1fr); } #gm-texto { min-height: 0; } }
 @media (max-width: 480px) { .gm-formas:has(button:nth-child(4):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.caminos.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 860px) { .caminos.tres { grid-template-columns: 1fr; } }

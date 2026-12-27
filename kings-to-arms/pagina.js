@@ -40,7 +40,7 @@ const API = 'https://api.dukkhaoverflow.com';
   const visor = document.getElementById('visor');
   if (!visor || !visor.showModal) return;
   const img = visor.querySelector('img');
-  document.querySelectorAll('.foto').forEach(f => f.addEventListener('click', () => {
+  document.querySelectorAll('.foto[data-grande]').forEach(f => f.addEventListener('click', () => {
     img.src = f.dataset.grande;
     img.alt = f.querySelector('img').alt;
     visor.showModal();

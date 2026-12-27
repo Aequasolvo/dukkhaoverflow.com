@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&family=Cinzel+Decorative:wght@700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=20261223c">
-<script src="pagina.js?v=20261223c" defer></script>
+<link rel="stylesheet" href="estilo.css?v=20261227a">
+<script src="pagina.js?v=20261227a" defer></script>
 <script src="mapas/mapas.js?v=20261223c" defer></script>
 <script src="mapas/generador.js?v=20261223c" defer></script>
 </head>
@@ -33,6 +33,7 @@
       <a href="#reinos">Reyes y mapas</a>
       <a href="#heroes">Héroes</a>
       <a href="#sinergias">Sinergias</a>
+      <a href="libro/">Libro</a>
       <a href="#musica">Música</a>
       <a href="#avance">Estado</a>
     </nav>
@@ -258,7 +259,21 @@
   </div>
 </section>
 
-<section class="seccion" id="tienda">
+<section class="seccion" id="libro">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>El libro del juego</h2>
+      <p>Todos los héroes, los monstruos y los objetos, en tres hojas.</p>
+    </div>
+    <div class="galeria hojas">
+      <a class="foto" href="libro/#heroes"><img src="libro/img/1-heroes-y-reyes-700.webp" alt="" loading="lazy"><span>Héroes y reyes</span></a>
+      <a class="foto" href="libro/#enemigos"><img src="libro/img/2-enemigos-pve-700.webp" alt="" loading="lazy"><span>Enemigos</span></a>
+      <a class="foto" href="libro/#objetos"><img src="libro/img/3-objetos-700.webp" alt="" loading="lazy"><span>Objetos y edificios</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="tienda">
   <div class="envoltura dos invertida">
     <figure class="captura"><button class="foto" data-grande="img/tienda.webp"><img src="img/tienda-800.webp" alt="La Tienda real con títulos, marcos, estandartes y festejos" loading="lazy"></button></figure>
     <div class="cabeza">
@@ -269,7 +284,7 @@
   </div>
 </section>
 
-<section class="seccion oscura" id="musica">
+<section class="seccion" id="musica">
   <div class="envoltura">
     <div class="cabeza">
       <h2>Música hecha para el juego</h2>
@@ -293,7 +308,7 @@
   </div>
 </section>
 
-<section class="seccion" id="avance">
+<section class="seccion oscura" id="avance">
   <div class="envoltura">
     <div class="cabeza">
       <h2>En qué va el desarrollo</h2>

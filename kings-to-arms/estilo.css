@@ -292,4 +292,9 @@ h3 { font-size: 23px; font-weight: 800; }
 .quienes span { color: var(--suave); font-size: 17px; margin-right: 10px; }
 .quienes img { width: 58px; height: 58px; margin-right: -6px; }
 #especiales .nota { margin-top: 32px; }
+.torres-cabeza { margin: 72px 0 32px; }
+.torres-cabeza h3 { font-size: clamp(26px, 3vw, 34px); margin: 0 0 10px; }
+.especiales.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; }
+@media (max-width: 480px) { .quienes img { width: 50px; height: 50px; } }
+@media (max-width: 860px) { .especiales.tres { grid-template-columns: 1fr; } }
 @media (max-width: 620px) { .especiales { grid-template-columns: 1fr; } }

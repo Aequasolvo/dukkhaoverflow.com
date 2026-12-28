@@ -22,22 +22,22 @@ const MAPAS = {
     ['fosos', 'Fosos', 'Cada base queda dentro de su propio río y el centro es campo abierto. Buena para defender.'],
     ['brazos', 'Dos brazos', 'Entre cada par de vecinos hay una franja neutral, con el dragón adentro.'],
     ['lagunas', 'Lagunas', 'Sin río ni puentes: se pasa por entre las lagunas y te pueden llegar por cualquier lado.']] },
-  minas: { nombre: 'Minas del Barón', rey: 'del Rey Codicia', arbol: ['ar_minas', 'ar_minas2'], suelo: '#a5794a', mancha: '#b98c58', roca: 1, orilla: '#6d4d30', agua: ['#3d2a1c', '#5b4029'], jefe: 'm_minas', formas: [
+  minas: { nombre: 'Minas del Barón', rey: 'del Rey Codicia', arbol: ['ar_minas', 'ar_minas2'], suelo: '#a5794a', mancha: '#b98c58', roca: 1, orilla: '#6d4d30', agua: ['#3d2a1c', '#5b4029'], jefe: 'm_minas', dragon: 'd_minas', formas: [
     ['canones', 'Cañones', 'Paredes de roca separan a los reyes y solo hay 3 pasos por lado, además del centro. Las 2 vagonetas de oro dan vueltas alrededor del altar.'],
     ['cavernas', 'Cavernas', 'Cada base está dentro de una caverna con 3 o 4 bocas. Se defiende bien, pero el oro queda afuera.'],
     ['pilares', 'Pilares', 'Grandes rocas sueltas. No hay paredes largas, pero sí muchos rincones para emboscar.'],
     ['boveda', 'Gran bóveda', 'Un muro redondo encierra el altar, con 8 entradas. Las vagonetas dan vueltas adentro.']] },
-  pantano: { nombre: 'Pantano Sombrío', rey: 'del Rey Sombrío', noche: 1, arbol: ['ar_pantano', 'ar_pantano2'], suelo: '#55683a', mancha: '#64783f', orilla: '#77704a', agua: ['#1c3a35', '#2f5a4c'], jefe: 'm_pantano', formas: [
+  pantano: { nombre: 'Pantano Sombrío', rey: 'del Duque Sombrío', noche: 1, arbol: ['ar_pantano', 'ar_pantano2'], suelo: '#55683a', mancha: '#64783f', orilla: '#77704a', agua: ['#1c3a35', '#2f5a4c'], jefe: 'm_pantano', dragon: 'd_pantano', formas: [
     ['islas', 'Archipiélago', 'Todo es agua menos las islas. Se avanza de isla en isla por pasarelas angostas.'],
     ['canales', 'Canales', 'Canales anchos y torcidos separan a los reyes. Los puentes son pocos y a oscuras.'],
     ['cienagas', 'Ciénagas', 'Muchos charcos grandes. Los faroles marcan los pasos seguros.'],
     ['isla', 'Isla del altar', 'Un pantano enorme rodea el altar y se entra por 8 calzadas.']] },
-  hielo: { nombre: 'Lago Helado', rey: 'de la Reina Escarcha', arbol: ['ar_hielo'], suelo: '#dbe6ef', mancha: '#eaf1f7', hielo: 1, orilla: '#ffffff', agua: ['#8fc4e4', '#b9def2'], jefe: 'm_hielo', formas: [
+  hielo: { nombre: 'Lago Helado', rey: 'de la Reina Escarcha', arbol: ['ar_hielo'], suelo: '#dbe6ef', mancha: '#eaf1f7', hielo: 1, orilla: '#ffffff', agua: ['#8fc4e4', '#b9def2'], jefe: 'm_hielo', dragon: 'd_hielo', formas: [
     ['gran', 'Gran lago', 'Un solo lago congelado al centro, con el altar encima. Se cruza a pie y más rápido que por la nieve.'],
     ['cuatro', 'Cuatro lagos', 'Un lago congelado entre cada par de vecinos: el atajo para atacarse.'],
     ['congelado', 'Río congelado', 'Un río helado en cruz, sin puentes. Sirve de camino rápido hacia el altar.'],
     ['pista', 'Anillo de hielo', 'Una pista de hielo rodea el altar: el que la controla llega primero a todos lados.']] },
-  volcan: { nombre: 'Volcán del Tirano', rey: 'del Rey Tirano', arbol: ['ar_volcan'], suelo: '#51443f', mancha: '#5e4f48', orilla: '#2a1d1a', agua: ['#f0560f', '#ffb02e'], lava: 1, jefe: 'm_volcan', muralla: 1, formas: [
+  volcan: { nombre: 'Volcán del Tirano', rey: 'del Gran Rey Tirano', arbol: ['ar_volcan'], suelo: '#51443f', mancha: '#5e4f48', orilla: '#2a1d1a', agua: ['#f0560f', '#ffb02e'], lava: 1, jefe: 'm_volcan', dragon: 'd_volcan', muralla: 1, formas: [
     ['anillo', 'Anillo de lava', 'La lava rodea el altar y solo se entra por 4 puentes, uno por rey.'],
     ['lava', 'Ríos de lava', 'Ríos de lava en cruz. A cada vecino se llega por 3 puentes o pasando por el altar.'],
     ['remolava', 'Remolino de lava', 'La lava baja girando desde el centro. Un vecino queda más a mano que el otro.'],
@@ -60,12 +60,14 @@ function agua(m, p) {   // negativo dentro del agua
 }
 const lejos = (m, p, r) => m.cosas.every(o => [0, 1, 2, 3].every(e => dist(girar(o[0], o[1], e), p) > r + (o[3] || 0)));
 // Un mapa del juego (valle.json y otros.json) listo para dibujar.
-const DET = { goblins: 'goblins', cementerio: 'cementerio', agua: 'agua', roca: 'roca', lava: 'lava', aire: 'aire' };
+const DET = { goblins: 'goblins', cementerio: 'cementerio', agua: 'agua', roca: 'roca', lava: 'lava', aire: 'aire', verdes: 'verdes' };
 const TAM = { bosque: ['arbol', 210], pozo: ['pozo', 110], mina: ['mina', 210], farol: ['farol', 110], respiradero: ['respiradero', 150], lapidas: ['lapidas', 150] };
 function delJuego(d, M) {
   const m = { b: d.b, rios: d.rios, lagos: d.lagos, tierras: d.tierras, puentes: [], pasarelas: [], cosas: [], solares: d.so, seg: d.seg, dr: d.dr, riel: d.ri, muros: d.mu, todo: d.f == 'islas', tormenta: M.hielo ? 1500 : 0 };
   for (const u of d.pu) if (u[5] == 2) { const x = Math.cos(u[2]) * (u[4] / 2 + 35), y = Math.sin(u[2]) * (u[4] / 2 + 35); m.pasarelas.push([[u[0] - x, u[1] - y], [u[0] + x, u[1] + y]]); } else m.puentes.push(u);
-  m.cosas.push([...d.dr, 'dragon', 0, 330]);
+  m.cosas.push([...d.dr, M.dragon || 'dragon', 0, 330]);
+  if (d.ta?.length) m.cosas.push([...d.ta, 'taller', 0, 230]);
+  m.cerros = d.ce || [];
   for (const t of d.to) m.cosas.push([t[0], t[1], t[2], 0, t[2].startsWith('torre_m') && t[2] != 'torre_mago' ? 180 : 190]);
   for (const z of d.zo) m.cosas.push([z[0], z[1], z[2] == 'goblins' && M.jefe || DET[z[2]], 0, 230]);
   for (const o of d.ob) if (TAM[o[2]]) m.cosas.push([o[0], o[1], TAM[o[2]][0], 0, TAM[o[2]][1]]);
@@ -73,9 +75,9 @@ function delJuego(d, M) {
 }
 
 // ---------------------------------------------------------------- dibujo
-const HOJA = ['castillo', 'maravilla', 'torre_arqueros', 'torre_mago', 'torre_musgo', 'torre', 'pozo', 'vagoneta', 'mina', 'farol', 'respiradero', 'puerta', 'cristal', 'hongo', 'lapidas', 'rocas', 'ar_valle', '', 'ar_minas', 'ar_minas2', 'ar_pantano', 'ar_pantano2', 'ar_hielo', 'ar_volcan', 'demonio', 'dragon', 'goblins', 'cementerio', 'agua', 'roca', 'lava', 'aire', 'm_minas', 'm_pantano', 'm_hielo', 'm_volcan'];
+const HOJA = ['castillo', 'maravilla', 'torre_arqueros', 'torre_mago', 'torre_musgo', 'torre', 'pozo', 'vagoneta', 'mina', 'farol', 'respiradero', 'puerta', 'cristal', 'hongo', 'lapidas', 'rocas', 'ar_valle', '', 'ar_minas', 'ar_minas2', 'ar_pantano', 'ar_pantano2', 'ar_hielo', 'ar_volcan', 'demonio', 'dragon', 'goblins', 'cementerio', 'agua', 'roca', 'lava', 'aire', 'm_minas', 'm_pantano', 'm_hielo', 'm_volcan', 'carreta', '', '', 'cofre', 'verdes', 'd_minas', 'd_hielo', 'd_pantano', 'd_volcan', 'taller'];
 const hoja = new Image();
-const CLARO = { goblins: '#8a7a3f', cementerio: '#77776f', lava: '#3a231a', roca: '#6d6a50', aire: '#79a067', agua: '#4f8f86', m_minas: '#7d5834', m_pantano: '#3d4a2a', m_hielo: '#b8c9d8', m_volcan: '#33261f' };
+const CLARO = { goblins: '#8a7a3f', verdes: '#4f7d33', cementerio: '#77776f', lava: '#3a231a', roca: '#6d6a50', aire: '#79a067', agua: '#4f8f86', m_minas: '#7d5834', m_pantano: '#3d4a2a', m_hielo: '#b8c9d8', m_volcan: '#33261f' };
 let tmp = null;
 
 function dibuja(cv, id, m, o = {}) {
@@ -86,6 +88,8 @@ function dibuja(cv, id, m, o = {}) {
   for (let i = 0; i < (chico ? 40 : 170); i++) { g.beginPath(); g.ellipse(r() * T, r() * T, P(60 + r() * 190), P(40 + r() * 120), r() * 3, 0, TAU); g.fill(); }
   g.globalAlpha = 1;
   for (const c of m.cosas) if (CLARO[c[2]]) cuatro(c, (x, y) => { const q = g.createRadialGradient(P(x), P(y), 0, P(x), P(y), P(150)); q.addColorStop(0, CLARO[c[2]] + 'e0'); q.addColorStop(.7, CLARO[c[2]] + 'a0'); q.addColorStop(1, CLARO[c[2]] + '00'); g.fillStyle = q; g.fillRect(P(x - 150), P(y - 150), P(300), P(300)); });
+  // cerros del Valle: 12 x 9 m, se suben por todos lados
+  for (const c of m.cerros || []) for (let e = 0; e < 4; e++) { const [x, y] = girar(c[0], c[1], e); g.save(); g.translate(P(x), P(y)); g.rotate(c[2] + e * Math.PI / 2); g.scale(1, .76); for (const [r, col] of [[205, '#2f5f22aa'], [185, '#6aa548'], [130, '#83bb58'], [75, '#a0cf70']]) { g.fillStyle = col; g.beginPath(); g.arc(0, 0, P(r), 0, TAU); g.fill(); } g.restore(); }
   // agua, lava, hielo o roca: se pinta aparte con su orilla y se le quitan las islas
   tmp ??= document.createElement('canvas');
   const capa = (mas, col) => {
@@ -141,6 +145,7 @@ function dibuja(cv, id, m, o = {}) {
     const f = Math.max(12 * (o.dpr || 1), T / 62); g.font = `700 ${f}px "Alegreya Sans",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
     const et = (x, y, t, bg, col) => { const w = g.measureText(t).width + f * .8; x = Math.min(T - w / 2 - 4, Math.max(w / 2 + 4, P(x))); y = Math.min(T - f, P(y)); g.fillStyle = bg; g.beginPath(); g.roundRect(x - w / 2, y - f * .68, w, f * 1.36, f * .3); g.fill(); g.fillStyle = col; g.fillText(t, x, y + f * .04); };
     for (let e = 0; e < 4; e++) { const q = girar(...m.b, e); et(q[0], q[1] + (M.muralla ? 560 : 425), e ? 'Rival ' + e : 'Tú', REY[e], '#fff'); const d = girar(...m.dr, e); et(d[0], d[1] + 150, 'Dragón', '#1d130ce0', '#ffb3a0'); }
+    if (cv.clientWidth > 480) for (const c of m.cosas) if (c[2] == 'taller') cuatro(c, (x, y) => et(x, y + 120, 'Taller', '#1d130ce0', '#f6ecd9'));
     et(C, C + 190, 'Demonio y altar', '#1d130ce0', '#ffcf3a');
   }
 }

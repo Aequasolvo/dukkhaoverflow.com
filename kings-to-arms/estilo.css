@@ -263,3 +263,23 @@ h3 { font-size: 23px; font-weight: 800; }
 .hoja a { display: block; }
 .hoja img { width: 100%; height: auto; border: 2px solid var(--borde); border-radius: var(--radio); }
 .hoja a:hover img { border-color: var(--oro); }
+
+/* Reliquias y edificios de la base */
+.reliquias { margin-top: 56px; }
+.reliquias ul, .obras { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 26px 20px; }
+.reliquias ul { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.obras { grid-template-columns: repeat(7, minmax(0, 1fr)); margin-top: 32px; }
+.reliquias li, .obras li { display: flex; flex-direction: column; text-align: center; align-items: center; }
+.reliquias img, .obras img { width: 100%; max-width: 132px; height: auto; margin-bottom: 8px; }
+.reliquias b, .obras b { font-weight: 800; font-size: 20px; line-height: 1.2; color: var(--oro); }
+.reliquias span, .obras span { color: var(--suave); font-size: 17px; line-height: 1.35; }
+.foto.ancha { aspect-ratio: 2 / 1; }
+@media (max-width: 960px) { .obras { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 620px) {
+  .foto.ancha { aspect-ratio: 16 / 9; }
+  .reliquias ul, .obras { grid-template-columns: 1fr; gap: 12px; }
+  .reliquias li, .obras li { display: grid; grid-template-columns: 76px 1fr; column-gap: 14px; text-align: left; justify-items: start; }
+  .reliquias img, .obras img { grid-row: span 2; width: 76px; margin: 0; }
+  .reliquias b, .obras b { align-self: end; }
+}
+@media (max-width: 720px) { .portada-fondo { object-position: 86% 45%; } }

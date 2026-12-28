@@ -17,10 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&family=Cinzel+Decorative:wght@700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=20261227b">
+<link rel="stylesheet" href="estilo.css?v=20261227c">
 <script src="pagina.js?v=20261227a" defer></script>
-<script src="mapas/mapas.js?v=20261227b" defer></script>
-<script src="mapas/generador.js?v=20261227b" defer></script>
+<script src="mapas/mapas.js?v=20261227c" defer></script>
+<script src="mapas/generador.js?v=20261227c" defer></script>
 </head>
 <body>
 
@@ -129,7 +129,7 @@
       <h2>Tus aldeanos levantan el reino</h2>
       <p>Empiezas solo con tu castillo. Ellos construyen lo demás, siempre en este orden, y se esconden si llega un rival.</p>
     </div>
-    <button class="foto ancha" data-grande="img/base.webp?v=2"><img src="img/base.webp?v=2" alt="Un reino azul con su castillo, el mercado, la atalaya, la fuente, la taberna, el monasterio y la maravilla" loading="lazy"></button>
+    <button class="foto ancha" data-grande="img/base.webp?v=3"><img src="img/base.webp?v=3" alt="Un reino azul con su castillo, el mercado, la atalaya, la fuente, la taberna, el monasterio, el observatorio y la maravilla" loading="lazy"></button>
     <ol class="obras">
       <li><img src="img/objetos/atalaya.webp" alt="" width="200" height="200" loading="lazy"><b>Atalaya</b><span>Los aldeanos se protegen ahí y disparan.</span></li>
       <li><img src="img/objetos/campana.webp" alt="" width="200" height="200" loading="lazy"><b>Campana</b><span>Tócala y todos tus héroes vuelven corriendo a casa.</span></li>
@@ -137,12 +137,45 @@
       <li><img src="img/objetos/mercado.webp" alt="" width="200" height="200" loading="lazy"><b>Mercado</b><span>Más oro para mejorar habilidades.</span></li>
       <li><img src="img/objetos/taberna.webp" alt="" width="200" height="200" loading="lazy"><b>Taberna</b><span>Un mercenario al azar se suma a tu ejército.</span></li>
       <li><img src="img/objetos/monasterio.webp" alt="" width="200" height="200" loading="lazy"><b>Monasterio</b><span>Cura de a poco en toda la base.</span></li>
+      <li><img src="img/objetos/observatorio.webp" alt="" width="200" height="200" loading="lazy"><b>Observatorio</b><span>Todo tu reino ve el doble de lejos.</span></li>
       <li><img src="img/objetos/maravilla.webp" alt="" width="200" height="200" loading="lazy"><b>Maravilla</b><span>Si la terminas, ganas la partida.</span></li>
     </ol>
   </div>
 </section>
 
-<section class="seccion" id="asedio">
+<section class="seccion" id="especiales">
+  <div class="envoltura">
+    <div class="cabeza">
+      <h2>Edificios que hay que tomar</h2>
+      <p>Hay uno de cada tipo por reino. Los toma un héroe de su clase con solo pasar. Si un rival te lo quita, pierdes lo que te daba.</p>
+    </div>
+    <div class="especiales">
+      <article>
+        <button class="foto" data-grande="img/forja.webp"><img src="img/forja-800.webp" alt="Los héroes azules alrededor de su Forja" loading="lazy"></button>
+        <h3>Forja</h3><p>Sales con una armadura que aguanta los golpes hasta romperse.</p>
+        <div class="quienes"><span>La toman</span><img src="img/heroes/guerrero.webp" alt="Guerrero" title="Guerrero" width="160" height="160" loading="lazy"><img src="img/heroes/lancero.webp" alt="Lancero" title="Lancero" width="160" height="160" loading="lazy"><img src="img/heroes/escudero.webp" alt="Escudero" title="Escudero" width="160" height="160" loading="lazy"><img src="img/heroes/barbara.webp" alt="Bárbara" title="Bárbara" width="160" height="160" loading="lazy"><img src="img/heroes/herrera.webp" alt="Herrera" title="Herrera" width="160" height="160" loading="lazy"></div>
+      </article>
+      <article>
+        <button class="foto" data-grande="img/oso.webp"><img src="img/oso-800.webp" alt="Un oso con la capa azul pelea junto a la Guarida del oso" loading="lazy"></button>
+        <h3>Guarida del oso</h3><p>Un oso sigue al héroe que la tomó y pelea a su lado.</p>
+        <div class="quienes"><span>La toman</span><img src="img/heroes/halconero.webp" alt="Halconero" title="Halconero" width="160" height="160" loading="lazy"><img src="img/heroes/grifonera.webp" alt="Grifonera" title="Grifonera" width="160" height="160" loading="lazy"><img src="img/heroes/cambiaformas.webp" alt="Cambiaformas" title="Cambiaformas" width="160" height="160" loading="lazy"></div>
+      </article>
+      <article>
+        <button class="foto" data-grande="img/santuario.webp"><img src="img/santuario-800.webp" alt="La Sanadora y el Monje junto al Santuario" loading="lazy"></button>
+        <h3>Santuario</h3><p>El aliado que iba a morir queda en pie con la mitad de su vida. Sirve una vez y hay que volver por otra.</p>
+        <div class="quienes"><span>Lo toman</span><img src="img/heroes/sanador.webp" alt="Sanadora" title="Sanadora" width="160" height="160" loading="lazy"><img src="img/heroes/monje.webp" alt="Monje" title="Monje" width="160" height="160" loading="lazy"></div>
+      </article>
+      <article>
+        <button class="foto" data-grande="img/ladrones.webp"><img src="img/ladrones-800.webp" alt="El Espía, el Bufón y el Corsario en la Guarida de ladrones" loading="lazy"></button>
+        <h3>Guarida de ladrones</h3><p>Mientras sea tuya, tu reino gana 50% más oro por cada rival o monstruo que mata.</p>
+        <div class="quienes"><span>La toman</span><img src="img/heroes/espia.webp" alt="Espía" title="Espía" width="160" height="160" loading="lazy"><img src="img/heroes/bufon.webp" alt="Bufón" title="Bufón" width="160" height="160" loading="lazy"><img src="img/heroes/corsario.webp" alt="Corsario" title="Corsario" width="160" height="160" loading="lazy"></div>
+      </article>
+    </div>
+    <p class="nota">El Explorador puede tomar cualquiera, pero el premio espera a un héroe de la clase correcta.</p>
+  </div>
+</section>
+
+<section class="seccion oscura" id="asedio">
   <div class="envoltura dos invertida">
     <figure class="captura"><button class="foto" data-grande="img/asedio.webp?v=2"><img src="img/asedio-800.webp?v=2" alt="Un castillo rojo en llamas mientras los héroes azules y sus gárgolas pelean en la puerta" loading="lazy"></button></figure>
     <div class="cabeza">
@@ -210,7 +243,7 @@
   <div class="envoltura">
     <div class="cabeza">
       <h2>Genera un mapa</h2>
-      <p>El mapa se arma en cada partida. Elige un reino, la forma del terreno y dónde parte tu base, o deja que lo decida la suerte. Aquí ves torres, campamentos, dragones y talleres de asedio.</p>
+      <p>El mapa se arma en cada partida. Elige un reino, la forma del terreno y dónde parte tu base, o deja que lo decida la suerte. Aquí ves torres, campamentos, dragones, talleres de asedio y edificios especiales.</p>
     </div>
     <div class="gm-reinos" id="gm-reinos" role="group" aria-label="Reino"></div>
     <div class="gm">
@@ -311,9 +344,9 @@
       <p>Todos los héroes, los monstruos y los objetos, en tres hojas.</p>
     </div>
     <div class="galeria hojas">
-      <a class="foto" href="libro/#heroes"><img src="libro/img/1-heroes-y-reyes-700.webp?v=4" alt="" loading="lazy"><span>Héroes y reyes</span></a>
+      <a class="foto" href="libro/#heroes"><img src="libro/img/1-heroes-y-reyes-700.webp?v=5" alt="" loading="lazy"><span>Héroes y reyes</span></a>
       <a class="foto" href="libro/#enemigos"><img src="libro/img/2-enemigos-pve-700.webp?v=3" alt="" loading="lazy"><span>Enemigos</span></a>
-      <a class="foto" href="libro/#objetos"><img src="libro/img/3-objetos-700.webp?v=6" alt="" loading="lazy"><span>Objetos y edificios</span></a>
+      <a class="foto" href="libro/#objetos"><img src="libro/img/3-objetos-700.webp?v=7" alt="" loading="lazy"><span>Objetos y edificios</span></a>
     </div>
   </div>
 </section>
@@ -369,6 +402,7 @@
           <li>Cinco reyes rivales en tres dificultades</li>
           <li>Cinco reinos y 22 formas de terreno</li>
           <li>Aldeanos, edificios y maravilla</li>
+          <li>Forja, guarida del oso, santuario y guarida de ladrones</li>
           <li>Talleres de asedio, arietes y gárgolas</li>
           <li>Un dragón y monstruos propios en cada reino</li>
           <li>Tutorial en tres partes</li>
@@ -387,7 +421,7 @@
       <div class="col proximo">
         <h3>Antes del lanzamiento</h3>
         <ul>
-          <li>Edificios especiales para capturar, como la forja y la guarida del oso</li>
+          <li>El Caballero Negro y su torre: un duelo contra tu rey, y si gana tu rey, el caballero pelea por ti</li>
           <li>Página en Steam</li>
           <li>Fecha de lanzamiento</li>
         </ul>

@@ -76,8 +76,8 @@ const io = new IntersectionObserver(l => {
   if (!l.some(x => x.isIntersecting)) return;
   io.disconnect();
   Promise.all([
-    ...['valle', 'otros'].map(n => fetch(`mapas/${n}.json`).then(r => { if (!r.ok) throw r.status; return r.json(); })),
-    new Promise((ok, no) => { hoja.onload = ok; hoja.onerror = no; hoja.src = 'mapas/modelos.webp'; }),
+    ...['valle', 'otros'].map(n => fetch(`mapas/${n}.json?v=3`).then(r => { if (!r.ok) throw r.status; return r.json(); })),
+    new Promise((ok, no) => { hoja.onload = ok; hoja.onerror = no; hoja.src = 'mapas/modelos.webp?v=3'; }),
     document.fonts ? document.fonts.load('700 16px "Alegreya Sans"').catch(() => 0) : 0,
   ]).then(([v, o]) => { juego = v.concat(o); empezar(); }).catch(() => { $('gm-texto').textContent = 'No se pudieron cargar los mapas. Recarga la página.'; });
 }, { rootMargin: '900px' });

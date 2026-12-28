@@ -1,6 +1,6 @@
 // Mapas para 4 reyes: formas de cada mapa y cómo se dibujan.
 // Todo se describe para el rey 0 (arriba a la izquierda) y se copia girado a los otros 3.
-const C = 2520, W = 5040, TAU = Math.PI * 2;
+const C = 2880, W = 5760, TAU = Math.PI * 2;
 const girar = (x, y, e) => e == 0 ? [x, y] : e == 1 ? [2 * C - y, x] : e == 2 ? [2 * C - x, 2 * C - y] : [y, 2 * C - x];
 const REY = ['#3d7cf2', '#d93a2b', '#3fae3a', '#8a3fd1'];
 const COLS = [580, 1290, 2000];
@@ -63,10 +63,11 @@ const lejos = (m, p, r) => m.cosas.every(o => [0, 1, 2, 3].every(e => dist(girar
 const DET = { goblins: 'goblins', cementerio: 'cementerio', agua: 'agua', roca: 'roca', lava: 'lava', aire: 'aire', verdes: 'verdes' };
 const TAM = { bosque: ['arbol', 210], pozo: ['pozo', 110], mina: ['mina', 210], farol: ['farol', 110], respiradero: ['respiradero', 150], lapidas: ['lapidas', 150] };
 function delJuego(d, M) {
-  const m = { b: d.b, rios: d.rios, lagos: d.lagos, tierras: d.tierras, puentes: [], pasarelas: [], cosas: [], solares: d.so, seg: d.seg, dr: d.dr, riel: d.ri, muros: d.mu, todo: d.f == 'islas', tormenta: M.hielo ? 1500 : 0 };
+  const m = { b: d.b, rios: d.rios, lagos: d.lagos, tierras: d.tierras, puentes: [], pasarelas: [], cosas: [], solares: [...d.so, [d.b[0] + 300, d.b[1] + 160]], seg: d.seg, dr: d.dr, riel: d.ri, muros: d.mu, todo: d.f == 'islas', tormenta: M.hielo ? 1500 : 0 };
   for (const u of d.pu) if (u[5] == 2) { const x = Math.cos(u[2]) * (u[4] / 2 + 35), y = Math.sin(u[2]) * (u[4] / 2 + 35); m.pasarelas.push([[u[0] - x, u[1] - y], [u[0] + x, u[1] + y]]); } else m.puentes.push(u);
   m.cosas.push([...d.dr, M.dragon || 'dragon', 0, 330]);
   if (d.ta?.length) m.cosas.push([...d.ta, 'taller', 0, 230]);
+  for (const r of d.er || []) m.cosas.push([r[0], r[1], r[2], 0, 230]);   // edificios especiales
   m.cerros = d.ce || [];
   for (const t of d.to) m.cosas.push([t[0], t[1], t[2], 0, t[2].startsWith('torre_m') && t[2] != 'torre_mago' ? 180 : 190]);
   for (const z of d.zo) m.cosas.push([z[0], z[1], z[2] == 'goblins' && M.jefe || DET[z[2]], 0, 230]);
@@ -75,7 +76,7 @@ function delJuego(d, M) {
 }
 
 // ---------------------------------------------------------------- dibujo
-const HOJA = ['castillo', 'maravilla', 'torre_arqueros', 'torre_mago', 'torre_musgo', 'torre', 'pozo', 'vagoneta', 'mina', 'farol', 'respiradero', 'puerta', 'cristal', 'hongo', 'lapidas', 'rocas', 'ar_valle', '', 'ar_minas', 'ar_minas2', 'ar_pantano', 'ar_pantano2', 'ar_hielo', 'ar_volcan', 'demonio', 'dragon', 'goblins', 'cementerio', 'agua', 'roca', 'lava', 'aire', 'm_minas', 'm_pantano', 'm_hielo', 'm_volcan', 'carreta', '', '', 'cofre', 'verdes', 'd_minas', 'd_hielo', 'd_pantano', 'd_volcan', 'taller'];
+const HOJA = ['castillo', 'maravilla', 'torre_arqueros', 'torre_mago', 'torre_musgo', 'torre', 'pozo', 'vagoneta', 'mina', 'farol', 'respiradero', 'puerta', 'cristal', 'hongo', 'lapidas', 'rocas', 'ar_valle', '', 'ar_minas', 'ar_minas2', 'ar_pantano', 'ar_pantano2', 'ar_hielo', 'ar_volcan', 'demonio', 'dragon', 'goblins', 'cementerio', 'agua', 'roca', 'lava', 'aire', 'm_minas', 'm_pantano', 'm_hielo', 'm_volcan', 'carreta', '', '', 'cofre', 'verdes', 'd_minas', 'd_hielo', 'd_pantano', 'd_volcan', 'taller', 'forja', 'oso', 'santuario', 'ladrones'];
 const hoja = new Image();
 const CLARO = { goblins: '#8a7a3f', verdes: '#4f7d33', cementerio: '#77776f', lava: '#3a231a', roca: '#6d6a50', aire: '#79a067', agua: '#4f8f86', m_minas: '#7d5834', m_pantano: '#3d4a2a', m_hielo: '#b8c9d8', m_volcan: '#33261f' };
 let tmp = null;
@@ -122,7 +123,7 @@ function dibuja(cv, id, m, o = {}) {
   // casillas
   if (o.casillas) {
     g.lineWidth = Math.max(1.5, P(9)); g.setLineDash([P(40), P(30)]); g.strokeStyle = M.hielo ? '#23456b99' : '#ffffff80';
-    for (const v of [935, 1645]) { g.beginPath(); g.moveTo(P(v), P(150)); g.lineTo(P(v), P(C - 40)); g.moveTo(P(150), P(v)); g.lineTo(P(C - 40), P(v)); g.stroke(); }
+    for (const v of [1008, 1862]) { g.beginPath(); g.moveTo(P(v), P(150)); g.lineTo(P(v), P(C - 40)); g.moveTo(P(150), P(v)); g.lineTo(P(C - 40), P(v)); g.stroke(); }
     g.setLineDash([]);
   }
   for (let e = 0; e < 4; e++) { const a = girar(m.b[0] - 400, m.b[1] - 400, e), b = girar(m.b[0] + 400, m.b[1] + 400, e), x = Math.min(a[0], b[0]), y = Math.min(a[1], b[1]); g.fillStyle = REY[e] + (chico ? '88' : '33'); g.strokeStyle = REY[e]; g.lineWidth = P(chico ? 36 : 16); g.beginPath(); g.roundRect(P(x), P(y), P(800), P(800), P(50)); g.fill(); g.stroke(); }
@@ -145,6 +146,8 @@ function dibuja(cv, id, m, o = {}) {
     const f = Math.max(12 * (o.dpr || 1), T / 62); g.font = `700 ${f}px "Alegreya Sans",sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle';
     const et = (x, y, t, bg, col) => { const w = g.measureText(t).width + f * .8; x = Math.min(T - w / 2 - 4, Math.max(w / 2 + 4, P(x))); y = Math.min(T - f, P(y)); g.fillStyle = bg; g.beginPath(); g.roundRect(x - w / 2, y - f * .68, w, f * 1.36, f * .3); g.fill(); g.fillStyle = col; g.fillText(t, x, y + f * .04); };
     for (let e = 0; e < 4; e++) { const q = girar(...m.b, e); et(q[0], q[1] + (M.muralla ? 560 : 425), e ? 'Rival ' + e : 'Tú', REY[e], '#fff'); const d = girar(...m.dr, e); et(d[0], d[1] + 150, 'Dragón', '#1d130ce0', '#ffb3a0'); }
+    const ROL = { forja: 'Forja', oso: 'Guarida del oso', santuario: 'Santuario', ladrones: 'Ladrones' };   // solo los de tu lado, para no llenar el mapa de letras
+    if (cv.clientWidth > 480) for (const c of m.cosas) if (ROL[c[2]]) et(c[0], c[1] + 115, ROL[c[2]], '#1d130ce0', '#f6ecd9');
     if (cv.clientWidth > 480) for (const c of m.cosas) if (c[2] == 'taller') cuatro(c, (x, y) => et(x, y + 120, 'Taller', '#1d130ce0', '#f6ecd9'));
     et(C, C + 190, 'Demonio y altar', '#1d130ce0', '#ffcf3a');
   }

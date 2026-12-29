@@ -211,6 +211,8 @@ h3 { font-size: 23px; font-weight: 800; }
 .pie p { margin: 0 0 6px; }
 .pie .menor { font-size: 16px; }
 
+.destacado { margin-top: clamp(32px, 5vw, 56px); }
+
 /* Visor de capturas */
 .visor { padding: 0; border: 0; background: transparent; max-width: min(1600px, 96vw); width: 100%; }
 .visor::backdrop { background: rgba(15, 9, 5, .92); }

@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,500&family=Cinzel+Decorative:wght@700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=20261228a">
+<link rel="stylesheet" href="estilo.css?v=20261229a">
 <script src="pagina.js?v=20261227a" defer></script>
 <script src="mapas/mapas.js?v=20261227c" defer></script>
 <script src="mapas/generador.js?v=20261227c" defer></script>
@@ -323,7 +323,7 @@
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/arquero.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Arquera</b><span class="ficha" hidden><i>Tiro largo, siempre que tenga línea de tiro.</i><ul><li><b>Lluvia de flechas</b> Ocho flechas sobre una zona.</li><li><b>Tiro certero</b> Una flecha que ignora la cobertura.</li><li><b>Ojo de halcón</b> Quieta o en una torre, llega más lejos y ve a través del pasto alto <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/mago.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Mago</b><span class="ficha" hidden><i>Fuego en arco que enciende el aceite.</i><ul><li><b>Meteoro</b> Cae sobre una zona.</li><li><b>Muro de fuego</b> Una línea que quema a quien la cruza.</li><li><b>Piromanía</b> Sus bolas dejan fuego en el suelo por un rato <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/sanador.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Sanadora</b><span class="ficha" hidden><i>Cura, da escudos y revive a los caídos.</i><ul><li><b>Revivir</b> Levanta a un caído, con usos contados.</li><li><b>Bendición</b> Un escudo que absorbe daño.</li><li><b>Manos curativas</b> Cura sola a un aliado herido <em>(pasiva)</em>.</li></ul></span></button>
-          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/picaro.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Pícaro</b><span class="ficha" hidden><i>Bombas, trampas y golpes por la espalda.</i><ul><li><b>Trampa</b> Explota cuando la pisan.</li><li><b>Bomba de humo</b> Dentro no se ve ni llegan las flechas.</li><li><b>Puñalada</b> Más daño por la espalda o el flanco <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/picaro.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Pícaro</b><span class="ficha" hidden><i>Bombas, trampas y golpes por la espalda.</i><ul><li><b>Trampa</b> Explota cuando la pisan. Puede tener diez puestas a la vez.</li><li><b>Bomba de humo</b> Esconde a los suyos y frena las flechas.</li><li><b>Puñalada</b> Más daño por la espalda o el flanco <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/lancero.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Lancero</b><span class="ficha" hidden><i>Alcance largo y doble daño al rey.</i><ul><li><b>Estocada</b> Un golpe fuerte que empuja.</li><li><b>Erizo de lanzas</b> Se planta y frena a quien se acerca.</li><li><b>Cazarreyes</b> Doble daño al rey rival <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bardo.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Bardo</b><span class="ficha" hidden><i>Acelera a los suyos y quita el miedo.</i><ul><li><b>Himno</b> Cura y quita el miedo a los cercanos.</li><li><b>Canción de guerra</b> Todos atacan y caminan más rápido.</li><li><b>Ritmo</b> Con aliados cerca, atacan más rápido <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/cazadora.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Cazadora</b><span class="ficha" hidden><i>Flechas y un lobo que nunca la deja.</i><ul><li><b>Ojo de cazadora</b> Ve más lejos y dentro del pasto alto.</li><li><b>Marcar presa</b> El marcado se ve en la niebla y recibe más daño.</li><li><b>Lobo compañero</b> Su lobo salta sobre el objetivo y lo derriba <em>(pasiva)</em>.</li></ul></span></button>
@@ -340,13 +340,20 @@
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/escudero.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Escudero</b><span class="ficha" hidden><i>El más resistente; planta un muro de escudos.</i><ul><li><b>Muro de escudos</b> Una barrera que frena los disparos.</li><li><b>Provocar</b> Los enemigos cercanos lo atacan solo a él.</li><li><b>Piel de hierro</b> Armadura cuando está herido o provocando <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/hechicera.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Hechicera</b><span class="ficha" hidden><i>Hielo que frena y congela grupos.</i><ul><li><b>Ventisca</b> Congela a un grupo.</li><li><b>Lanza de hielo</b> Atraviesa y frena.</li><li><b>Frío</b> Sus disparos frenan a los heridos <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/tempestario.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Tempestario</b><span class="ficha" hidden><i>Rayos que saltan de enemigo en enemigo.</i><ul><li><b>Rayo en cadena</b> Salta a tres enemigos.</li><li><b>Tormenta</b> Una nube que descarga sobre una zona.</li><li><b>Carga estática</b> Cada cuarto ataque alcanza a otro enemigo <em>(pasiva)</em>.</li></ul></span></button>
-          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/espia.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Espía</b><span class="ficha" hidden><i>Se disfraza con el color del rival.</i><ul><li><b>Disfraz</b> Las torres y la IA rival lo dejan pasar.</li><li><b>Sombra</b> Invisible por unos segundos.</li><li><b>Espía</b> Ve a través del pasto alto y cada tanto revela a un enemigo <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/espia.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Espía</b><span class="ficha" hidden><i>Cada rival cree que es de los suyos.</i><ul><li><b>Sabotaje</b> Detiene la construcción de un edificio rival y le roba oro.</li><li><b>Sombra</b> Invisible por unos segundos. Si ataca, ese golpe hace el triple.</li><li><b>Espía</b> Cada rival tarda en descubrir su disfraz. Ve a través del pasto alto y cada tanto revela a un enemigo <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/nigromante.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Nigromante</b><span class="ficha" hidden><i>Levanta monstruos caídos para su bando.</i><ul><li><b>Alzar muertos</b> Un monstruo caído pelea para ti.</li><li><b>Drenar vida</b> Daña y se cura lo mismo.</li><li><b>Aura de miedo</b> Con un monstruo alzado, asusta a los cercanos <em>(pasiva)</em>.</li></ul></span></button>
-          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bruja.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Bruja</b><span class="ficha" hidden><i>Maldice y convierte en sapo.</i><ul><li><b>Maldición</b> El maldito recibe más daño.</li><li><b>Sapo</b> Convierte a un enemigo en sapo.</li><li><b>Mal de ojo</b> Sus golpes frenan a malditos y cercanos <em>(pasiva)</em>.</li></ul></span></button>
+          <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/bruja.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Bruja</b><span class="ficha" hidden><i>Sus cuervos maldicen a los rivales.</i><ul><li><b>Cuervos</b> Cada uno vuela hacia un rival distinto, lo maldice y lo picotea.</li><li><b>Sapo</b> Convierte a un enemigo en sapo.</li><li><b>Maldición</b> Quien le hace daño queda maldito y recibe más daño <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/zapador.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Zapador</b><span class="ficha" hidden><i>Se infiltra bajo tierra y cubre a los suyos.</i><ul><li><b>Túnel</b> Avanza bajo tierra sin que nadie lo vea.</li><li><b>Carga explosiva</b> Triple daño a los edificios y a los muros.</li><li><b>Sacos automáticos</b> Pone cobertura apenas le apuntan a un aliado <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/artillero.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Artillero</b><span class="ficha" hidden><i>Una catapulta que rompe coberturas.</i><ul><li><b>Catapulta</b> Rompe muros, sacos y carretas.</li><li><b>Metralla</b> Poco daño y mucho miedo.</li><li><b>Ingeniero de asedio</b> Quieto, daña más a las estructuras <em>(pasiva)</em>.</li></ul></span></button>
           <button class="heroe" aria-haspopup="dialog"><img src="img/heroes/grifonera.webp?v=2" alt="" width="160" height="160" loading="lazy"><b>Grifonera</b><span class="ficha" hidden><i>Vuela sobre ríos y muros.</i><ul><li><b>Picada</b> Cae sobre un enemigo y lo derriba.</li><li><b>Rescate</b> Se lleva volando a un aliado.</li><li><b>Jinete del cielo</b> Ve por encima del pasto alto <em>(pasiva)</em>.</li></ul></span></button>
           <!--/heroes-->
+    </div>
+    <div class="dos destacado">
+      <div class="cabeza">
+        <h3>La Bruja y sus cuervos</h3>
+        <p>La Bruja lanza sus cuervos y cada uno busca a un rival distinto. Lo maldice y lo picotea, y todo tu reino le hace más daño. Parte con dos cuervos y con sus mejoras llega a cinco.</p>
+      </div>
+      <figure class="captura"><button class="foto" data-grande="img/cuervos.webp"><img src="img/cuervos-800.webp" alt="La Bruja azul lanza sus cuervos morados contra los héroes rojos; los malditos tienen un aro morado" loading="lazy"></button></figure>
     </div>
   </div>
 </section>
@@ -432,7 +439,7 @@
   <div class="envoltura">
     <div class="cabeza">
       <h2>En qué va el desarrollo</h2>
-      <p>Al 28 de diciembre de 2026.</p>
+      <p>Al 29 de diciembre de 2026.</p>
     </div>
     <div class="avance">
       <div class="col hecho">
@@ -464,7 +471,6 @@
       <div class="col proximo">
         <h3>Antes del lanzamiento</h3>
         <ul>
-          <li>La Bruja y sus cuervos: una bandada que vuela hacia los rivales y los maldice</li>
           <li>Página en Steam</li>
           <li>Fecha de lanzamiento</li>
         </ul>
